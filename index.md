@@ -24,6 +24,7 @@ A Multiple Imputation Framework for Cardiogenic Shock Research.](https://www.sci
 
 - Ponzano M, Rotem RS, **Bellavia A**. [Complex methods for complex data: key considerations for interpretable and actionable results in exposome research.](https://link.springer.com/article/10.1007/s10654-025-01281-2) European Journal of Epidemiology
 
+
 **Selected Educational Papers and Commentaries**
 
 - [Complex methods for complex data: key considerations for interpretable and actionable results in exposome research.](https://link.springer.com/article/10.1007/s10654-025-01281-2) European Journal of Epidemiology
@@ -37,6 +38,7 @@ A Multiple Imputation Framework for Cardiogenic Shock Research.](https://www.sci
 - [Cox Regression Model in Clinical Research: Overview of Key Properties and Interpretation.](https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.124.072956) Circulation
 
 - [Heterogeneity of Treatment Effects in Clinical Trials: Overview of Multivariable Approaches and Practical Recommendations.](https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.124.069857) Circulation
+
 
 **Full list of publications**: [link](https://andreabellavia.github.io/publications/)
 
