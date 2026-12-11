@@ -53,7 +53,7 @@ Accompanying R material available [here](https://github.com/andreabellavia/stats
 - [med4way:](https://pubmed.ncbi.nlm.nih.gov/30452641/) a Stata command for estimating the 4-way decomposition of the total effect in mediation analysis
 - [wqsreg:](https://github.com/PonzanoMarta/wqsreg) a Stata command for estimating Weighted Quantile Sum regression for continuous, binary, and count outcomes
 
-- ## Current Teaching
+## Current Teaching
 
 - Harvard T.H. Chan School of Public Health - EPI236: Analytic Issues of Clinical Epidemiology, [Summer Program in Clinical Effectiveness](https://www.hsph.harvard.edu/clinical-effectiveness) (2024-)
 - Harvard T.H. Chan School of Public Health - [EH245: Statistical Methods for Environmental Mixtures and Exposome Research](https://link.springer.com/book/9783031789861) (2019-)
