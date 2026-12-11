@@ -7,7 +7,7 @@ permalink: /publications/
 
 **2026**
 
-- 124\. Lai YP, Melloni GEM, Murphy SA, Sabatine MS, Scirica BM, Ruff CT, Marston NA, **Bellavia A**. Machine Learning–Based Discovery of Clinical Heterogeneity in Polygenic Risk for Coronary Artery Disease. American Journal of Epidemiology - in press
+- 124\. Lai YP, Melloni GEM, Murphy SA, Sabatine MS, Scirica BM, Ruff CT, Marston NA, **Bellavia A**. [Machine Learning–Based Discovery of Clinical Heterogeneity in Polygenic Risk for Coronary Artery Disease.](https://academic.oup.com/aje/advance-article-abstract/doi/10.1093/aje/kwag321/9213652?utm_source=authortollfreelink&utm_campaign=aje&utm_medium=email) American Journal of Epidemiology
 
 - 123\. Kaur G, Small AM, **Bellavia A**, Burns JA, Chiu N, Ginder CR, Gibson KM, Jarolim P, Lopes MS, Miller M, Patel SM, Singal S, Zamani S, Bohula EA, Morrow DA, Berg DD. [DPP3 as a Biomarker in Patients with Cardiovascular Critical Illness](https://onlinejcf.com/article/S1071-9164(26)00633-0/fulltext). Journal of Cardiac Failure  
 
