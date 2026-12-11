@@ -13,7 +13,7 @@ My research focuses on the application of statistical and machine learning appro
 
 **Selected Recent Publications**
 
--Lai YP, Melloni GEM, Murphy SA, Sabatine MS, Scirica BM, Ruff CT, Marston NA, **Bellavia A**. [Machine Learning–Based Discovery of Clinical Heterogeneity in Polygenic Risk for Coronary Artery Disease.](https://academic.oup.com/aje/advance-article-abstract/doi/10.1093/aje/kwag321/9213652?utm_source=authortollfreelink&utm_campaign=aje&utm_medium=email) American Journal of Epidemiology
+- Lai YP, Melloni GEM, Murphy SA, Sabatine MS, Scirica BM, Ruff CT, Marston NA, **Bellavia A**. [Machine Learning–Based Discovery of Clinical Heterogeneity in Polygenic Risk for Coronary Artery Disease.](https://academic.oup.com/aje/advance-article-abstract/doi/10.1093/aje/kwag321/9213652?utm_source=authortollfreelink&utm_campaign=aje&utm_medium=email) American Journal of Epidemiology
 
 - Giugliano RP, Bohula EA, **Bellavia A**, De Ferrari GM, Leiter A, Nicolau JC, Bhatia AK, Murphy SA, Liu L, Wang H, Blaha V, Erglis A, Ferreira J, Goudev A, Jensen HK, Gabor Kiss R, Montalescot G, Parkhomenko A, Sattar N, Sinnaeve P, Slapikas R, da Silva Lima GP, Sabatine MS on behalf of the VESALIUS-CV Investigators. [Effects of Evolocumab on Mortality Outcomes in Patients Without Previous Myocardial Infarction or Stroke: A Prespecified Analysis of the VESALIUS-CV Randomized Clinical Trial](https://www.ahajournals.org/doi/epub/10.1161/CIRCULATIONAHA.126.082436). Circulation
 
