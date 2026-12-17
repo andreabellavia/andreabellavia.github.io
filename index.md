@@ -6,7 +6,7 @@
 
 ## Research 
 
-My research focuses on the application of statistical and machine learning approaches for the assessment of complex predictors and interactions in precision cardiovascular medicine and exposome-wide analysis. More details and several slides of recent talks and presentations are available [here](https://andreabellavia.github.io/presentations/)
+My research focuses on the development and application of statistical and machine learning methods for complex data in clinical and epidemiologic research, with a particular emphasis on cardiovascular epidemiology, clinical trial methodology, and the integration of molecular biomarkers in precision medicine. More details and several slides of recent talks and presentations are available [here](https://andreabellavia.github.io/presentations/)
 
 
 ## Publications
