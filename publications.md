@@ -7,7 +7,7 @@ permalink: /publications/
 
 **2026**
 
-- 125\. Gaeta A, Ran X, Murphy SA, Berg DD, Morrow DA, **Bellavia A**. Pseudo-Values for Estimating Observed Risk in Time-to-Event Prediction Model Calibration. Journal of Clinical Epidemiology - in press 
+- 125\. Gaeta A, Ran X, Murphy SA, Berg DD, Morrow DA, **Bellavia A**. [Pseudo-Values for Estimating Observed Risk in Time-to-Event Prediction Model Calibration.](https://www.jclinepi.com/article/S0895-4356(26)00528-7/abstract) Journal of Clinical Epidemiology
 
 - 124\. Lai YP, Melloni GEM, Murphy SA, Sabatine MS, Scirica BM, Ruff CT, Marston NA, **Bellavia A**. [Machine Learning–Based Discovery of Clinical Heterogeneity in Polygenic Risk for Coronary Artery Disease.](https://academic.oup.com/aje/advance-article-abstract/doi/10.1093/aje/kwag321/9213652?utm_source=authortollfreelink&utm_campaign=aje&utm_medium=email) American Journal of Epidemiology
 
